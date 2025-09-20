@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban-Aura–Clothing Brand</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="https://images.unsplash.com/photo-1606813902916-7a9937f6a62d?w=400"
+      <h1>Urban Aura</h1>
+    </div>
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h2>Discover Style with Elegance</h2>
+    <p>Trendy. Comfortable. Affordable.</p>
+  </section>
+
+  <!-- Collection -->
+  <section id="collection" class="collection">
+    <h2>Our Collection</h2>
+    <div class="grid">
+
+      <div class="item">
+        <img src="images/hoodie.jpg" alt="Cozy Hoodie">
+        <h3>Cozy Hoodie</h3>
+        <p>₨4,500</p>
+        <button class="btn order-btn" data-name="Cozy Hoodie" data-price="₨4,500">Order Now</button>
+      </div>
+
+      <div class="item">
+        <img src="images/jeans.jpg" alt="Classic Jeans">
+        <h3>Classic Jeans</h3>
+        <p>₨2,800</p>
+        <button class="btn order-btn" data-name="Classic Jeans" data-price="₨2,800">Order Now</button>
+      </div>
+
+      <div class="item">
+        <img src="images/top.jpg" alt="Trendy Top">
+        <h3>Trendy Top</h3>
+        <p>₨1,750</p>
+        <button class="btn order-btn" data-name="Trendy Top" data-price="₨1,750">Order Now</button>
+      </div>
+
+      <div class="item">
+        <img src="images/shoes.jpg" alt="Shoe Alchemist">
+        <h3>Shoe Alchemist</h3>
+        <p>₨3,200</p>
+        <button class="btn order-btn" data-name="Shoe Alchemist" data-price="₨3,200">Order Now</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      Aurora Vogue is more than just a clothing brand – it is a celebration of individuality, style, and comfort. 
+      Our mission is to craft timeless fashion pieces that blend elegance with everyday practicality, ensuring 
+      that every customer feels confident and unique. With a strong commitment to quality, affordability, and 
+      creativity, we strive to redefine modern clothing with a touch of sophistication.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 031407917123</p>
+    <p>✉️ shumailaabdulrehman662@gmail.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Aurora Vogue. All rights reserved.</p>
+  </footer>
+
+  <!-- Hidden Order Form -->
+  <div id="orderForm" class="order-form">
+    <div class="order-box">
+      <h2>Complete Your Order</h2>
+      <p id="selectedProduct"></p>
+      <form id="orderFormSubmit">
+        <input type="text" id="customerName" placeholder="Your Name" required>
+        <input type="text" id="customerAddress" placeholder="Your Address" required>
+        <input type="text" id="customerPhone" placeholder="Your Phone Number" required>
+        <button type="submit" class="btn">Place Order</button>
+        <button type="button" class="btn cancel">Cancel</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
+
